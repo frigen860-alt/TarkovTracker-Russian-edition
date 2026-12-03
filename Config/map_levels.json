@@ -1,0 +1,323 @@
+{
+  "streetsoftarkov": {
+    "defaultSvgLayer": "Ground_Level",
+    "levels": [
+      {
+        "name": "5-й этаж",
+        "svgLayer": "Fifth_Floor",
+        "defaultVisible": false,
+        "minHeight": 25,
+        "maxHeight": 10000
+      },
+      {
+        "name": "4-й этаж",
+        "svgLayer": "Fourth_Floor",
+        "defaultVisible": false,
+        "minHeight": 20,
+        "maxHeight": 25
+      },
+      {
+        "name": "3-й этаж",
+        "svgLayer": "Third_Floor",
+        "defaultVisible": false,
+        "minHeight": 15,
+        "maxHeight": 20
+      },
+      {
+        "name": "2-й этаж",
+        "svgLayer": "Second_Floor",
+        "defaultVisible": false,
+        "minHeight": 10,
+        "maxHeight": 15
+      },
+      {
+        "name": "Подземелье",
+        "svgLayer": "Underground_Level",
+        "defaultVisible": false,
+        "minHeight": -10000,
+        "maxHeight": -6
+      }
+    ]
+  },
+  "groundzero": {
+    "defaultSvgLayer": "Ground_Level",
+    "levels": [
+      {
+        "name": "3-й этаж",
+        "svgLayer": "Third_Floor",
+        "defaultVisible": false,
+        "minHeight": 32.3,
+        "maxHeight": 1000
+      },
+      {
+        "name": "2-й этаж",
+        "svgLayer": "Second_Floor",
+        "defaultVisible": false,
+        "minHeight": 28,
+        "maxHeight": 32.3
+      },
+      {
+        "name": "Гараж",
+        "svgLayer": "Underground_Level",
+        "defaultVisible": false,
+        "minHeight": -1000,
+        "maxHeight": 14
+      }
+    ]
+  },
+  "customs": {
+    "defaultSvgLayer": "Ground_Level",
+    "levels": [
+      {
+        "name": "3-й этаж",
+        "svgLayer": "Third_Floor",
+        "defaultVisible": false,
+        "minHeight": 5.7,
+        "maxHeight": 1000
+      },
+      {
+        "name": "2-й этаж",
+        "svgLayer": "Second_Floor",
+        "defaultVisible": false,
+        "minHeight": 2.7,
+        "maxHeight": 5.7
+      },
+      {
+        "name": "Подземелье",
+        "svgLayer": "Underground_Level",
+        "defaultVisible": false,
+        "minHeight": -1000,
+        "maxHeight": 0.5
+      }
+    ]
+  },
+  "factory": {
+    "defaultSvgLayer": "Ground_Floor",
+    "levels": [
+      {
+        "name": "3-й этаж",
+        "svgLayer": "Third_Floor",
+        "defaultVisible": false,
+        "minHeight": 9,
+        "maxHeight": 1000
+      },
+      {
+        "name": "2-й этаж",
+        "svgLayer": "Second_Floor",
+        "defaultVisible": false,
+        "minHeight": 3,
+        "maxHeight": 9
+      },
+      {
+        "name": "Тоннели",
+        "svgLayer": "Basement",
+        "defaultVisible": false,
+        "minHeight": -1000,
+        "maxHeight": -1
+      }
+    ]
+  },
+  "interchange": {
+    "defaultSvgLayer": "Ground_Level",
+    "levels": [
+      {
+        "name": "3-й этаж",
+        "svgLayer": "Second_Floor",
+        "defaultVisible": false,
+        "minHeight": 34,
+        "maxHeight": 1000
+      },
+      {
+        "name": "2-й этаж",
+        "svgLayer": "First_Floor",
+        "defaultVisible": true,
+        "minHeight": 25,
+        "maxHeight": 34
+      }
+    ]
+  },
+  "lab": {
+    "defaultSvgLayer": "First_Level",
+    "levels": [
+      {
+        "name": "2-й уровень",
+        "svgLayer": "Second_Level",
+        "defaultVisible": false,
+        "minHeight": 3,
+        "maxHeight": 1000
+      },
+      {
+        "name": "Тех. этаж",
+        "svgLayer": "Technical_Level",
+        "defaultVisible": false,
+        "minHeight": -1000,
+        "maxHeight": -0.9
+      }
+    ]
+  },
+  "labyrinth": {
+    "defaultSvgLayer": "Ground_Level",
+    "levels": []
+  },
+  "lighthouse": {
+    "defaultSvgLayer": "Ground_Level",
+    "levels": []
+  },
+  "reserve": {
+    "defaultSvgLayer": "Ground_Level",
+    "levels": [
+      {
+        "name": "Бункеры",
+        "svgLayer": "Bunkers",
+        "defaultVisible": false,
+        "minHeight": -1000,
+        "maxHeight": -7.27
+      }
+    ]
+  },
+  "shoreline": {
+    "defaultSvgLayer": "Ground_Level",
+    "levels": [
+      {
+        "name": "3-й этаж",
+        "svgLayer": "Third_Floor",
+        "defaultVisible": false,
+        "minHeight": 2,
+        "maxHeight": 1000
+      },
+      {
+        "name": "2-й этаж",
+        "svgLayer": "Second_Floor",
+        "defaultVisible": false,
+        "minHeight": -1,
+        "maxHeight": 2
+      },
+      {
+        "name": "Подземелье",
+        "svgLayer": "Underground_Level",
+        "defaultVisible": false,
+        "minHeight": -8,
+        "maxHeight": -5
+      }
+    ]
+  },
+  "terminal": {
+    "defaultSvgLayer": "Ground_Level",
+    "levels": []
+  },
+  "woods": {
+    "defaultSvgLayer": "Ground_Level",
+    "levels": []
+  },
+  "icebreaker": {
+    "defaultSvgLayer": "Infirmary",
+    "exclusiveLayers": true,
+    "levels": [
+      {
+        "name": "Крыша мостика",
+        "svgLayer": "Bridge_Roof",
+        "defaultVisible": false,
+        "minHeight": 43.8,
+        "maxHeight": 10000
+      },
+      {
+        "name": "Мостик",
+        "svgLayer": "Bridge",
+        "defaultVisible": false,
+        "minHeight": 40.7,
+        "maxHeight": 43.8
+      },
+      {
+        "name": "Лестница закрыта",
+        "svgLayer": "Stairs_Blocked",
+        "defaultVisible": false,
+        "minHeight": 37.6,
+        "maxHeight": 40.7
+      },
+      {
+        "name": "Палуба офицеров",
+        "svgLayer": "Officers_Deck",
+        "defaultVisible": false,
+        "minHeight": 34.5,
+        "maxHeight": 37.6
+      },
+      {
+        "name": "Каюты (верх)",
+        "svgLayer": "Accommodation_Upper",
+        "defaultVisible": false,
+        "minHeight": 31.4,
+        "maxHeight": 34.5
+      },
+      {
+        "name": "Каюты (сред.)",
+        "svgLayer": "Accommodation_Mid",
+        "defaultVisible": false,
+        "minHeight": 28.3,
+        "maxHeight": 31.4
+      },
+      {
+        "name": "Каюты (низ)",
+        "svgLayer": "Accommodation_Lower",
+        "defaultVisible": false,
+        "minHeight": 25.3,
+        "maxHeight": 28.3
+      },
+      {
+        "name": "Спортзал/столовая",
+        "svgLayer": "Gym_Canteen",
+        "defaultVisible": false,
+        "minHeight": 22.2,
+        "maxHeight": 25.3
+      },
+      {
+        "name": "Верт. площадка",
+        "svgLayer": "Helipad",
+        "defaultVisible": false,
+        "minHeight": 19.57,
+        "maxHeight": 22.2
+      },
+      {
+        "name": "Склад",
+        "svgLayer": "Storage_Security",
+        "defaultVisible": false,
+        "minHeight": 15.0,
+        "maxHeight": 18.92
+      },
+      {
+        "name": "Топл. насосы",
+        "svgLayer": "Fuel_Pumps",
+        "defaultVisible": false,
+        "minHeight": 11.9,
+        "maxHeight": 15.0
+      },
+      {
+        "name": "Насосы (низ)",
+        "svgLayer": "Fuel_Pumps_Lower",
+        "defaultVisible": false,
+        "minHeight": 8.8,
+        "maxHeight": 11.9
+      },
+      {
+        "name": "Машинное (верх)",
+        "svgLayer": "Engine_Room_Upper",
+        "defaultVisible": false,
+        "minHeight": 5.7,
+        "maxHeight": 8.8
+      },
+      {
+        "name": "Машинный зал",
+        "svgLayer": "Engine_Room",
+        "defaultVisible": false,
+        "minHeight": 3.6,
+        "maxHeight": 5.7
+      },
+      {
+        "name": "Пункт управления",
+        "svgLayer": "Control_Room",
+        "defaultVisible": false,
+        "minHeight": -10000,
+        "maxHeight": 3.6
+      }
+    ]
+  }
+}

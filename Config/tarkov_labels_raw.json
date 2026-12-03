@@ -1,0 +1,2733 @@
+{
+  "streets-of-tarkov": [
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Приморский проспект",
+      "x": 9,
+      "z": 308,
+      "rotation": -90,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Приморский проспект",
+      "x": 9,
+      "z": 104,
+      "rotation": -90,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Приморский проспект",
+      "x": 9,
+      "z": -80,
+      "rotation": -90,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "ул. Климова",
+      "x": 125,
+      "z": 10,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "ул. Климова",
+      "x": -104,
+      "z": 28,
+      "rotation": 10,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Никитская ул.",
+      "x": -125,
+      "z": 210,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Верхняя ул.",
+      "x": -112,
+      "z": 361,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "ул. Малевича",
+      "x": -200,
+      "z": 290,
+      "rotation": -64,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Чеканная ул.",
+      "x": 111,
+      "z": 251,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Нижняя ул.",
+      "x": -101,
+      "z": 441,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "ул. Разведчиков",
+      "x": 174,
+      "z": 430,
+      "rotation": -30,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Змейский переулок",
+      "x": 140,
+      "z": 150,
+      "rotation": -68,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Камчатская ул.",
+      "x": 232,
+      "z": 100,
+      "rotation": -90,
+      "size": 80
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "ТЦ на Климова",
+      "x": -128,
+      "z": -35,
+      "size": 90
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Белуга",
+      "x": -45,
+      "z": -52,
+      "size": 90
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "ЖК «Кардинал»",
+      "x": 99,
+      "z": -71,
+      "size": 90
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Стройка",
+      "x": 230,
+      "z": 295,
+      "size": 90
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Лексос",
+      "x": 66,
+      "z": 305,
+      "size": 90
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Sparja Grocery",
+      "x": 140,
+      "z": 300,
+      "size": 90
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Кинотеатр",
+      "x": -175,
+      "z": 400,
+      "size": 90
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Шестёрочка",
+      "x": -218,
+      "z": 135,
+      "size": 90
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Отель «Пайнвуд»",
+      "x": -35,
+      "z": 64,
+      "size": 90
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Teppakot / Koener",
+      "x": 65,
+      "z": 398,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Конкордия",
+      "x": 140,
+      "z": 362,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Банк «Кардинал»",
+      "x": 89,
+      "z": -20,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "LERM Expo",
+      "x": 239,
+      "z": -60,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Sparja Express",
+      "x": -64,
+      "z": 166,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Burger Spot",
+      "x": -30,
+      "z": 138,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Почта",
+      "x": 42,
+      "z": 97,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Аптека 1",
+      "x": 42,
+      "z": 160,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Офис",
+      "x": -173,
+      "z": 226,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Ресторан на углу",
+      "x": -197,
+      "z": 340,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Аптека 2",
+      "x": -43,
+      "z": 335,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Аптека 3",
+      "x": 90,
+      "z": -277,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Tarbank",
+      "x": 67,
+      "z": 230,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Школа",
+      "x": 211,
+      "z": 129,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Ветклиника",
+      "x": 222,
+      "z": 173,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Hive",
+      "x": -212,
+      "z": 300,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Семейный магазин",
+      "x": -223,
+      "z": 279,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Отель с меченой комнатой",
+      "x": -200,
+      "z": 248,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Южный отель",
+      "x": -175,
+      "z": 297,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Заброшенный завод",
+      "x": -119,
+      "z": 287,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Закусочная",
+      "x": -80,
+      "z": 235,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Приморский, 49",
+      "x": -13,
+      "z": 244,
+      "size": 70
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Кафе «Престижио»",
+      "x": 39,
+      "z": 230,
+      "rotation": -45,
+      "size": 60
+    },
+    {
+      "mapKey": "streets-of-tarkov",
+      "projection": "interactive",
+      "text": "Bilbo Coffee",
+      "x": -70,
+      "z": 343,
+      "size": 60
+    }
+  ],
+  "ground-zero": [
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "TerraGroup",
+      "x": -50,
+      "z": 0
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Skyside",
+      "x": 150,
+      "z": 1
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Fusion",
+      "x": 141,
+      "z": 142
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Empire",
+      "x": 14,
+      "z": 201
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Capital Insight",
+      "x": 115,
+      "z": 285
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Nakatani",
+      "x": 2,
+      "z": 324
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Elemental Global",
+      "x": 80,
+      "z": -118
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Oasis",
+      "x": 115,
+      "z": 104,
+      "size": 70,
+      "bottom": 22,
+      "top": 30
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Винотека ASAP",
+      "x": 115,
+      "z": 30,
+      "size": 70,
+      "bottom": 22,
+      "top": 27
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Tarbank",
+      "x": 43,
+      "z": 150,
+      "size": 70
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Отель GAGRIN",
+      "x": 58,
+      "z": 234,
+      "size": 70
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "M Showroom",
+      "x": 97,
+      "z": 223,
+      "size": 70
+    },
+    {
+      "mapKey": "ground-zero",
+      "projection": "interactive",
+      "text": "Научный офис",
+      "x": -13,
+      "z": 48,
+      "size": 60,
+      "bottom": 28,
+      "top": 28
+    }
+  ],
+  "customs": [
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Красный ангар",
+      "x": -215,
+      "z": -119
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Общежития",
+      "x": 200,
+      "z": 150
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Новая заправка",
+      "x": 404,
+      "z": 31
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Старая заправка",
+      "x": 331,
+      "z": -173
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Крепость",
+      "x": 201,
+      "z": -127
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Крэкахаус",
+      "x": 83,
+      "z": -153
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Дом стримеров",
+      "x": 567,
+      "z": -67,
+      "size": 90
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Главный мост",
+      "x": -69,
+      "z": 9,
+      "rotation": "6",
+      "size": 90
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Снайперский холм",
+      "x": 110,
+      "z": 85,
+      "size": 90
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Склад",
+      "x": -288,
+      "z": -134,
+      "size": 90
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Стоянка вагончиков",
+      "x": -211,
+      "z": -219,
+      "size": 90
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Мост из мусора",
+      "x": -66,
+      "z": 46,
+      "size": 90
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Мастерская",
+      "x": 106,
+      "z": -90,
+      "size": 90
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Снайперский хребет",
+      "x": 491,
+      "z": 63,
+      "rotation": "5"
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Старая стройка",
+      "x": 75,
+      "z": -9,
+      "size": 90
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Скелет",
+      "x": 200,
+      "z": -13,
+      "rotation": "-9"
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Склад 3",
+      "x": 390,
+      "z": -94
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Депо",
+      "x": 472,
+      "z": -67
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Склад 7",
+      "x": 555,
+      "z": -118
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Военный КПП",
+      "x": 572,
+      "z": 0
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Автостанция",
+      "x": 238,
+      "z": 53,
+      "size": 90
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Склад 4",
+      "x": 333,
+      "z": -67
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Опора ЛЭП",
+      "x": 497,
+      "z": 110
+    },
+    {
+      "mapKey": "customs",
+      "projection": "interactive",
+      "text": "Склад 17",
+      "x": 46,
+      "z": -59,
+      "size": 90
+    }
+  ],
+  "factory": [
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Офисное здание",
+      "x": 21,
+      "z": 39,
+      "size": 80,
+      "bottom": -1,
+      "top": 10000
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Главный офис",
+      "x": 15.5,
+      "z": 39,
+      "size": 80,
+      "bottom": 6,
+      "top": 10000
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Комната со взламываемой дверью",
+      "x": 24.5,
+      "z": 39,
+      "size": 80,
+      "bottom": 6,
+      "top": 10000
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Запертый офис",
+      "x": 30.5,
+      "z": 39,
+      "size": 80,
+      "bottom": 6,
+      "top": 10000
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Северная лестница",
+      "x": 35,
+      "z": 39,
+      "size": 80,
+      "bottom": -1,
+      "top": 10000
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Южная лестница",
+      "x": 9,
+      "z": 39,
+      "size": 80,
+      "bottom": -1,
+      "top": 10000
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Верхний переход",
+      "x": 34,
+      "z": 26,
+      "size": 80,
+      "bottom": 6,
+      "top": 10000
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Переход",
+      "x": 29.5,
+      "z": 17,
+      "size": 80,
+      "bottom": -1,
+      "top": 10000
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Раздевалки",
+      "x": 29,
+      "z": 41,
+      "size": 80,
+      "bottom": 3,
+      "top": 5
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Умывальники",
+      "x": 15,
+      "z": 41,
+      "size": 80,
+      "bottom": 3,
+      "top": 5
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Дыра",
+      "x": 20,
+      "z": 42,
+      "size": 80,
+      "bottom": 3,
+      "top": 5
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Платформа",
+      "x": -3,
+      "z": 37,
+      "size": 80,
+      "bottom": -1,
+      "top": 5
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Серверная",
+      "x": -21,
+      "z": 27,
+      "size": 80,
+      "bottom": 3,
+      "top": 5
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Медпалатка",
+      "x": -18,
+      "z": -29,
+      "size": 80,
+      "bottom": -1,
+      "top": 2
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Силосы",
+      "x": 4.5,
+      "z": 10.5,
+      "bottom": -1,
+      "top": 2
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Упавший вертолёт",
+      "x": 30,
+      "z": -8.5,
+      "size": 80,
+      "bottom": -1,
+      "top": 10000
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Яма",
+      "x": -1,
+      "z": 16,
+      "size": 80,
+      "bottom": -10000,
+      "top": -2
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Подземный тайник",
+      "x": -2,
+      "z": -24.5,
+      "size": 80,
+      "bottom": -10000,
+      "top": -2
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Бункер Диких",
+      "x": -20.5,
+      "z": 23,
+      "size": 80,
+      "bottom": -1,
+      "top": 2
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Синие контейнеры",
+      "x": -18,
+      "z": 50,
+      "bottom": -1,
+      "top": 2
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Деревянная комната",
+      "x": -45.5,
+      "z": 61,
+      "size": 80,
+      "bottom": -1,
+      "top": 2
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Стеклянный коридор",
+      "x": 68.25,
+      "z": -20,
+      "size": 80,
+      "bottom": -1,
+      "top": 2
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Котлы",
+      "x": 56,
+      "z": 5,
+      "size": 80,
+      "bottom": -1,
+      "top": 5
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Насосная станция",
+      "x": 41,
+      "z": -11,
+      "size": 80,
+      "bottom": -1,
+      "top": 5
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Восточные коридоры",
+      "x": 44,
+      "z": -36,
+      "size": 80,
+      "bottom": -1,
+      "top": 2
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Погрузчики",
+      "x": 66,
+      "z": -42,
+      "size": 80,
+      "bottom": -1,
+      "top": 2
+    },
+    {
+      "mapKey": "factory",
+      "projection": "interactive",
+      "text": "Балки",
+      "x": 18,
+      "z": 4,
+      "bottom": 6,
+      "top": 10000
+    }
+  ],
+  "interchange": [
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Электростанция",
+      "x": -186.4,
+      "z": -318.7,
+      "size": 100,
+      "bottom": -1,
+      "top": 10
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Картинг",
+      "x": 155,
+      "z": -253,
+      "size": 80,
+      "bottom": -1,
+      "top": 10
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Four Camp",
+      "x": 158,
+      "z": -78.5,
+      "size": 80,
+      "bottom": -1,
+      "top": 10
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Грузовые контейнеры",
+      "x": 68.2,
+      "z": 312.9,
+      "size": 80,
+      "bottom": -1,
+      "top": 10
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Пролом в стене",
+      "x": -260.2,
+      "z": 123.8,
+      "size": 80,
+      "bottom": -1,
+      "top": 10
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Пандусы",
+      "x": -175.5,
+      "z": 145.1,
+      "size": 80,
+      "bottom": -1,
+      "top": 10
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Башня OLI",
+      "x": 202.3,
+      "z": 219.4,
+      "size": 80,
+      "bottom": -1,
+      "top": 10
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Башня IDEA",
+      "x": 46.5,
+      "z": -358.5,
+      "size": 80,
+      "bottom": -1,
+      "top": 10
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Лагерь Диких",
+      "x": 263.2,
+      "z": -11.1,
+      "size": 80,
+      "bottom": -1,
+      "top": 10
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Стройка на шоссе",
+      "x": 373.5,
+      "z": -391.2,
+      "bottom": -1,
+      "top": 10
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Паркинг A",
+      "x": 33,
+      "z": -222,
+      "size": 80,
+      "bottom": -1000,
+      "top": 24
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Паркинг B",
+      "x": 47,
+      "z": -112,
+      "size": 80,
+      "bottom": -1000,
+      "top": 24
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Паркинг C",
+      "x": 0,
+      "z": 47,
+      "size": 80,
+      "bottom": -1000,
+      "top": 24
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Паркинг D",
+      "x": 20,
+      "z": 138,
+      "size": 80,
+      "bottom": -1000,
+      "top": 24
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "IDEA",
+      "x": -34,
+      "z": -235,
+      "size": 80,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Гошан",
+      "x": -115,
+      "z": -45,
+      "size": 80,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "OLI",
+      "x": -28,
+      "z": 140,
+      "size": 80,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Nortex",
+      "x": 87,
+      "z": -165,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "TRend",
+      "x": 60,
+      "z": -152,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Mode7",
+      "x": 69.5,
+      "z": -134,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "TTS",
+      "x": 19,
+      "z": -129,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Книжный магазин",
+      "x": -38,
+      "z": -129,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Dino Clothes",
+      "x": 91,
+      "z": -119,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "EMERCOM",
+      "x": 18,
+      "z": -103,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Kostin",
+      "x": -28,
+      "z": -103,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Bizarro",
+      "x": -65,
+      "z": -103,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Spiel",
+      "x": 92,
+      "z": -87,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Voyage",
+      "x": -18,
+      "z": -87,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Viking",
+      "x": 57,
+      "z": -66,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Mantis",
+      "x": 13,
+      "z": -66,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "German",
+      "x": -18,
+      "z": -72,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "The National",
+      "x": 57,
+      "z": -32,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Brutal",
+      "x": 13,
+      "z": -32,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Kiba",
+      "x": -18,
+      "z": -25,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Pretty Lights",
+      "x": -34,
+      "z": -20,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Telespot",
+      "x": 92,
+      "z": -18,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Revis",
+      "x": 62,
+      "z": -12,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "ADIK",
+      "x": 19,
+      "z": -6,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Generic",
+      "x": -28,
+      "z": 0.5,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Top Brand",
+      "x": 92,
+      "z": 15,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Спорттовары",
+      "x": 61,
+      "z": 15,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Yushka",
+      "x": 70,
+      "z": 32,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Rasmussen",
+      "x": 19.5,
+      "z": 26,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Avokado",
+      "x": -37,
+      "z": 26,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Boots 4 Life",
+      "x": 91,
+      "z": 55,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Texho",
+      "x": 61,
+      "z": 50,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Dom",
+      "x": 6,
+      "z": 49,
+      "size": 65,
+      "bottom": 25,
+      "top": 33
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Father & Sons",
+      "x": 38,
+      "z": -170,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Tarkovstar",
+      "x": 69,
+      "z": -150,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Eastland",
+      "x": 26,
+      "z": -149,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Arena",
+      "x": 71,
+      "z": -130,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "ТАРЗДРАВ",
+      "x": 54,
+      "z": -128,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "МЕБЕЛЬ МК",
+      "x": 20,
+      "z": -128,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Intourist",
+      "x": 69,
+      "z": -116,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Burger Spot",
+      "x": -27,
+      "z": -103,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "FCK",
+      "x": 70,
+      "z": -94,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "McDaniels",
+      "x": 70,
+      "z": -87,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Tarducks",
+      "x": 64,
+      "z": -69,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Coffee Joy",
+      "x": 43,
+      "z": -69,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Jacob & Jacob",
+      "x": 15,
+      "z": -74,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "ПУШКИН",
+      "x": -34,
+      "z": -79,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Sushi Huyushi",
+      "x": 64,
+      "z": -34,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Подземный проход",
+      "x": -17,
+      "z": -32,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Burger House",
+      "x": 67,
+      "z": -23.5,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Philly Cute",
+      "x": -34,
+      "z": -24,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Shiccos",
+      "x": 67,
+      "z": -16,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "МУЗЕЙ ИСТОРИИ",
+      "x": 17,
+      "z": 0,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Papillon",
+      "x": 92,
+      "z": 17,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "ЗАКРЫТО НА РЕМОНТ",
+      "x": 58,
+      "z": 13,
+      "size": 60,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "НА-СВЯЗИ",
+      "x": 70,
+      "z": 27,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "СКОРО ОТКРЫТИЕ",
+      "x": 54,
+      "z": 24,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Figaro",
+      "x": 19,
+      "z": 26,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "АПТЕКА",
+      "x": 71,
+      "z": 47,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "SARA",
+      "x": 53,
+      "z": 47,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Urban Clothes",
+      "x": 26,
+      "z": 46,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "TECHLIGHT",
+      "x": 91,
+      "z": 54,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    },
+    {
+      "mapKey": "interchange",
+      "projection": "interactive",
+      "text": "Магазин одежды",
+      "x": 39,
+      "z": 67,
+      "size": 65,
+      "bottom": 34,
+      "top": 999
+    }
+  ],
+  "the-lab": [
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Паркинг",
+      "x": -230,
+      "z": -400,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Вестибюли №1",
+      "x": -246,
+      "z": -379,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Вестибюли №2",
+      "x": -216,
+      "z": -379,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Главная рабочая зона",
+      "x": -172,
+      "z": -342,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Переговорная",
+      "x": -148,
+      "z": -398,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Медблок, ур. 1",
+      "x": -130,
+      "z": -398,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Испытательная комната",
+      "x": -130,
+      "z": -356,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Серверная",
+      "x": -125,
+      "z": -308,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Тоннели склада",
+      "x": -116,
+      "z": -266,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Склад",
+      "x": -163,
+      "z": -269,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Ворота склада",
+      "x": -170,
+      "z": -248,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Лекционный зал",
+      "x": -207,
+      "z": -305,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Зона отдыха",
+      "x": -221,
+      "z": -343,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Спортзал",
+      "x": -236,
+      "z": -302,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Мужская раздевалка",
+      "x": -241,
+      "z": -280,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Женская раздевалка",
+      "x": -232,
+      "z": -280,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Котельная",
+      "x": -259,
+      "z": -366,
+      "size": 90,
+      "bottom": -1000,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Казармы охраны",
+      "x": -260,
+      "z": -319,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Ресепшен",
+      "x": -260,
+      "z": -342,
+      "size": 90,
+      "bottom": -0.8,
+      "top": 2
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Административный офис",
+      "x": -260,
+      "z": -364,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Офис охраны",
+      "x": -254,
+      "z": -320,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Охрана №1",
+      "x": -244,
+      "z": -378,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Охрана №2",
+      "x": -215,
+      "z": -379,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Конференц-зал",
+      "x": -229,
+      "z": -343,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Столовая",
+      "x": -219,
+      "z": -302,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Офисы №1",
+      "x": -189,
+      "z": -401,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Офисы №2",
+      "x": -149,
+      "z": -401,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Медблок, ур. 2",
+      "x": -130,
+      "z": -401,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Стерильная лаборатория",
+      "x": -130,
+      "z": -361,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Пункт управления",
+      "x": -169,
+      "z": -288,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    },
+    {
+      "mapKey": "the-lab",
+      "projection": "interactive",
+      "text": "Коридор к зданию №2",
+      "x": -250,
+      "z": -281,
+      "size": 90,
+      "bottom": 3,
+      "top": 1000
+    }
+  ],
+  "lighthouse": [
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Железнодорожное депо",
+      "x": -30,
+      "z": -882
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Нарколаборатория",
+      "x": -120,
+      "z": -841
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Водоочистные сооружения",
+      "x": -65,
+      "z": -600
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Цех 1",
+      "x": 40,
+      "z": -618
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Цех 2",
+      "x": -97,
+      "z": -737
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Цех 3",
+      "x": -189,
+      "z": -665
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Трубы",
+      "x": -182,
+      "z": -552
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Пулемётная точка",
+      "x": 18,
+      "z": -453
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Остров",
+      "x": -177,
+      "z": -356
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Домики",
+      "x": -278,
+      "z": -323
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Коттеджи",
+      "x": -162,
+      "z": -225
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Магазин",
+      "x": -55,
+      "z": -288
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Красное кирпичное здание",
+      "x": -75,
+      "z": -284
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Склон",
+      "x": -151,
+      "z": -243
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Лодочные гаражи",
+      "x": 125,
+      "z": -153
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Сухое дерево",
+      "x": 62,
+      "z": -60
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Стройка",
+      "x": 0,
+      "z": -188
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Курорт Pikes Peak",
+      "x": -107,
+      "z": -53
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Большое шале",
+      "x": -133,
+      "z": 100
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Теннисный корт",
+      "x": -70,
+      "z": 129
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Остров Смотрителя",
+      "x": 382,
+      "z": 496
+    },
+    {
+      "mapKey": "lighthouse",
+      "projection": "interactive",
+      "text": "Место крушения",
+      "x": -125,
+      "z": 296
+    }
+  ],
+  "reserve": [
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Здания К",
+      "x": 28,
+      "z": -102,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Белая королева",
+      "x": -25,
+      "z": 180,
+      "rotation": -15,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Белая пешка",
+      "x": -104,
+      "z": 93,
+      "rotation": 14,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Чёрный слон",
+      "x": -140,
+      "z": -14.5,
+      "rotation": 14,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Белый слон",
+      "x": -67,
+      "z": -30,
+      "rotation": 14,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Белый король",
+      "x": -49.5,
+      "z": 15.5,
+      "rotation": 14,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Чёрный конь",
+      "x": 14.5,
+      "z": -10.8,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Белый конь",
+      "x": 82.2,
+      "z": -30.2,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Белая ладья",
+      "x": 149,
+      "z": -124,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Ж/д станция",
+      "x": 161,
+      "z": -149,
+      "rotation": 14,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Чёрная пешка",
+      "x": -165,
+      "z": 57,
+      "rotation": -75,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Казармы",
+      "x": 167,
+      "z": -222,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Бункеры Е1",
+      "x": -220,
+      "z": -13,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Бункеры Е2",
+      "x": 173,
+      "z": -3,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "д — складские бункеры",
+      "x": 80,
+      "z": -167,
+      "rotation": 14,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Гараж",
+      "x": 96,
+      "z": 30,
+      "rotation": -75,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Мастерская",
+      "x": 55.5,
+      "z": 60.6,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Заправка",
+      "x": 29.7,
+      "z": 29.5,
+      "rotation": 14,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Грузовой двор",
+      "x": -31,
+      "z": -150,
+      "rotation": 14,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "K1",
+      "x": -1,
+      "z": -71,
+      "rotation": 14,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "K2",
+      "x": 66,
+      "z": -90,
+      "rotation": 14,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "K3",
+      "x": -5.5,
+      "z": -94,
+      "rotation": 14,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "K4",
+      "x": 60,
+      "z": -112,
+      "rotation": 14,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "K5",
+      "x": -10.5,
+      "z": -115,
+      "rotation": 14,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "K6",
+      "x": 54,
+      "z": -132,
+      "rotation": 14,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Купол",
+      "x": -8.5,
+      "z": 175,
+      "size": 80,
+      "bottom": -6
+    },
+    {
+      "mapKey": "reserve",
+      "projection": "interactive",
+      "text": "Плац",
+      "x": -120,
+      "z": 37,
+      "rotation": 14,
+      "size": 80,
+      "bottom": -6
+    }
+  ],
+  "shoreline": [
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Санаторий",
+      "x": -258.2,
+      "z": -71.2,
+      "size": 100,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Электростанция",
+      "x": -215.8,
+      "z": 178.4,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Заправка",
+      "x": -189.3,
+      "z": 420,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Метеостанция",
+      "x": -496,
+      "z": 257,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Радиовышка",
+      "x": -708.9,
+      "z": 93.91,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Болото",
+      "x": 326,
+      "z": -118.5,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Деревня",
+      "x": 418.4,
+      "z": 118,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Домики",
+      "x": 288,
+      "z": 144,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Коттеджи",
+      "x": 128,
+      "z": 93,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Мост с танком",
+      "x": -355,
+      "z": 188,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Причал",
+      "x": -338.6,
+      "z": 525,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Остров Диких",
+      "x": 216,
+      "z": 424,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Автобусная остановка",
+      "x": -96,
+      "z": -6,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Стройка",
+      "x": 52,
+      "z": 134,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Бункер",
+      "x": -153,
+      "z": -290,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Кран",
+      "x": -625,
+      "z": 484,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Ферма Диких",
+      "x": -622,
+      "z": -202,
+      "bottom": -4,
+      "top": -2
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Западное крыло",
+      "x": -171,
+      "z": -83,
+      "bottom": -100,
+      "top": 100
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Восточное крыло",
+      "x": -329,
+      "z": -83,
+      "bottom": -100,
+      "top": 100
+    },
+    {
+      "mapKey": "shoreline",
+      "projection": "interactive",
+      "text": "Администрация",
+      "x": -252,
+      "z": -146,
+      "bottom": -100,
+      "top": 100
+    }
+  ],
+  "woods": [
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Лесопилка",
+      "x": 10,
+      "z": -3
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Деревня Диких",
+      "x": -485,
+      "z": -390
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Старая лесопилка",
+      "x": -517,
+      "z": -210
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Деревня сектантов",
+      "x": -80,
+      "z": -680
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Лагерь USEC",
+      "x": 290,
+      "z": -475
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Военный лагерь",
+      "x": -188,
+      "z": 235
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Пруды",
+      "x": -5,
+      "z": -515,
+      "size": 80
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Место крушения",
+      "x": -252,
+      "z": -37,
+      "size": 80
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "КПП",
+      "x": 239,
+      "z": -65,
+      "size": 70
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Хижина",
+      "x": 244,
+      "z": 125,
+      "size": 70
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Лесозаготовки",
+      "x": -16,
+      "z": -122,
+      "size": 70
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Домики",
+      "x": -3,
+      "z": -74,
+      "size": 70
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Автобусная остановка",
+      "x": -234,
+      "z": 357,
+      "size": 70
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Лагерь Егеря",
+      "x": -327,
+      "z": 19,
+      "size": 70
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Снайперская скала",
+      "x": 85,
+      "z": -147,
+      "size": 70
+    },
+    {
+      "mapKey": "woods",
+      "projection": "interactive",
+      "text": "Конвой",
+      "x": 200,
+      "z": -606,
+      "size": 70
+    }
+  ]
+}
